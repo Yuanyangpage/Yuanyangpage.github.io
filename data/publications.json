@@ -1,5 +1,22 @@
 [
   {
+    "id": "reductioncontrolledtunable2026",
+    "title": "Reduction‐Controlled Tunable Synthesis of Covellite (CuS) Nanoparticles from Water‐Soluble Single‐Source Precursors",
+    "authors": "Xiang Xu, Siqiao Huang, Desmond A. Koomson, Tannith‐Jade Cole, Yuanyang Xie, Jagodish C. Sarker, David Pugh, Cécile A. Dreiss, Graeme Hogarth",
+    "journal": "Small",
+    "details": "2026, 22(27), e14339",
+    "year": 2026,
+    "doi": "10.1002/smll.202514339",
+    "pdf": "paper/small2026.pdf",
+    "thumbnail": "images/publications/reductioncontrolledtunable2026.jpg",
+    "featured": true,
+    "keywords": [
+      "reduction",
+      "controlled",
+      "tunable"
+    ]
+  },
+  {
     "id": "electricallydrivenchiral2026",
     "title": "Electrically driven chiral emission from plasmonic tunnel junctions",
     "authors": "Yuanyang Xie, Alexey V. Krasavin, Anatoly V. Zayats",
@@ -17,20 +34,20 @@
     ]
   },
   {
-    "id": "reductioncontrolledtunable2026",
-    "title": "Reduction‐Controlled Tunable Synthesis of Covellite (CuS) Nanoparticles from Water‐Soluble Single‐Source Precursors",
-    "authors": "Xiang Xu, Siqiao Huang, Desmond A. Koomson, Tannith‐Jade Cole, Yuanyang Xie, Jagodish C. Sarker, David Pugh, Cécile A. Dreiss, Graeme Hogarth",
-    "journal": "Small",
-    "details": "2026, 22(27), e14339",
+    "id": "dynamicstransversespin2026",
+    "title": "Dynamics of transverse spin and longitudinal fields of cylindrical vector beams in optically active media",
+    "authors": "Yuanyang Xie, Alexey V. Krasavin, Anatoly V. Zayats, Andrei Afanasev",
+    "journal": "Opto-Electronic Advances",
+    "details": "2026, 9, 260139",
     "year": 2026,
-    "doi": "10.1002/smll.202514339",
-    "pdf": "paper/small2026.pdf",
-    "thumbnail": "images/publications/reductioncontrolledtunable2026.jpg",
+    "doi": "10.29026/oea.2026.260139",
+    "pdf": "paper/OEA2026Azi-rad.pdf",
+    "thumbnail": "images/publications/OEA2026Azi-rad.png",
     "featured": true,
     "keywords": [
-      "reduction",
-      "controlled",
-      "tunable"
+      "dynamics",
+      "transverse",
+      "longitudinal"
     ]
   },
   {
